@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilih 4 U — Senarai Produk</title>
+
+<style>
+    body { font-family: "Poppins", sans-serif; background: linear-gradient(135deg,#ffdef2,#ffdca8,#c4e9ff); margin:0; padding:20px; color:#333;}
+    h1 { text-align:center; font-size:28px; margin-bottom:20px; font-weight:800; color:#ff3e9e; text-shadow:2px 2px 0 white;}
+    .category { background:white; padding:16px; margin-bottom:18px; border-radius:20px; box-shadow:0 5px 0 #ff8ac6; cursor:pointer; transition:.2s; display:flex; align-items:center; gap:12px; border:3px solid #ffbae7;}
+    .category:hover { transform:translateY(-4px); box-shadow:0 8px 0 #ff6db7;}
+    .category-icon { font-size:26px;}
+    .product-list { display:none; padding-left:25px; margin-top:10px;}
+    .product { background:white; padding:12px; margin:10px 0; border-radius:15px; border:2px solid #ffc4e9; display:flex; align-items:center; gap:8px; font-size:15px; font-weight:500; transition:.2s; box-shadow:0 4px 0 #ff9ed2;}
+    .product:hover { transform:translateX(6px); background:#fff0fb;}
+    a { text-decoration:none; color:#ff2f8e; font-weight:700;}
+    .footer { margin-top:30px; padding:15px; background:#ffffffaa; border-radius:15px; text-align:center; font-size:14px; font-weight:600; color:#ff2f8e; box-shadow:0 4px 0 #ff7bbf; border:2px solid #ffc4e9;}
+</style>
+
+<script>
+function toggleList(id){ var list=document.getElementById(id); list.style.display=list.style.display==="block"?"none":"block"; }
+</script>
+</head>
+<body>
+
+<h1>🎉 Pilih 4 U — Produk Best 🎉</h1>
+
+<!-- Peralatan Elektrik -->
+<div class="category" onclick="toggleList('elektrik')">
+<span class="category-icon">⚡</span><strong>Peralatan Elektrik</strong>
+</div>
+<div id="elektrik" class="product-list">
+    <div class="product">🍱 <a href="https://vt.tiktok.com/ZSHTpnSf51j5g-FtLEZ/">Hulmers Electric Food Steamer 26L</a></div>
+    <div class="product">💨 <a href="https://vt.tiktok.com/ZSHTpWxbERLca-wOoTK/">MMX SteamXpert Iron 2400W</a></div>
+    <div class="product">🍲 <a href="https://vt.tiktok.com/ZSHTcuWGFHgtj-5BQLi/">Non Stick Multi Cooker 4L</a></div>
+    <div class="product">🌀 <a href="https://vt.tiktok.com/ZSHTcxJKo7ABE-aKuCH/">Kipas Desktop USB Tanpa Wayar</a></div>
+    <div class="product">🌬️ <a href="https://vt.tiktok.com/ZSHTcx9UuadUj-FubmC/">Hulmers Indoor Air Purifier</a></div>
+</div>
+
+<!-- Gadget -->
+<div class="category" onclick="toggleList('gadget')">
+<span class="category-icon">🔧</span><strong>Gadget</strong>
+</div>
+<div id="gadget" class="product-list">
+    <div class="product">☔ <a href="https://vt.tiktok.com/ZSHTpWP786xjw-GYPNv/">Payung Automatik 24 Rusuk</a></div>
+    <div class="product">🥤 <a href="https://vt.tiktok.com/ZSHTcxryNE5QB-ct872/">Hulmers Thermos Bottle</a></div>
+    <div class="product">📍 <a href="https://vt.tiktok.com/ZSHTcxqTbvHTx-y1crB/">UGREEN SmartTag Link</a></div>
+</div>
+
+<!-- Barangan Rumah -->
+<div class="category" onclick="toggleList('rumah')">
+<span class="category-icon">🏠</span><strong>Barangan Rumah</strong>
+</div>
+<div id="rumah" class="product-list">
+    <div class="product">🧹 <a href="https://vt.tiktok.com/ZSHTpWY7TTXrA-0Fb7U/">Penyapu Sawang & Kipas Siling</a></div>
+    <div class="product">🪥 <a href="https://vt.tiktok.com/ZSHTcyWXLJS3e-phIhj/">Pemegang Berus Gigi Elektrik</a></div>
+    <div class="product">🔪 <a href="https://vt.tiktok.com/ZSHTcughMMxJd-xjr8V/">Kitchen Knife Set 6 in 1</a></div>
+    <div class="product">🪵 <a href="https://vt.tiktok.com/ZSHTcusPCNK2P-IMYWK/">Penyangkut Kayu 8 Cangkuk</a></div>
+    <div class="product">🗑️ <a href="https://vt.tiktok.com/ZSHTc93uv688t-6YTyA/">Kitchen Hanging Dustbin</a></div>
+    <div class="product">✂️ <a href="https://vt.tiktok.com/ZSHTcx82YYm2p-3Oouh/">Alat Pemotong Dapur 5-in-1</a></div>
+    <div class="product">🧽 <a href="https://vt.tiktok.com/ZSHTcxYEWX1cB-pudwn/">Alas Kaki Dapur Diatom</a></div>
+    <div class="product">🪣 <a href="https://vt.tiktok.com/ZSHTcx6uqYPeX-mMAQp/">Baldi Lipat 18L</a></div>
+    <div class="product">🗑️ <a href="https://vt.tiktok.com/ZSHTcxDXNL1W7-uSpiG/">Drawstring Trash Bags</a></div>
+    <div class="product">🧼 <a href="https://vt.tiktok.com/ZSHTcxfuCtVu4-5Dtez/">Sabun Badang Fabric</a></div>
+    <div class="product">🧴 <a href="https://vt.tiktok.com/ZSHTcxXXxLv5U-FUug8/">Penghilang Noda Minyak Kelapa</a></div>
+    <div class="product">🦟 <a href="https://vt.tiktok.com/ZSHTcxByoUky7-KoQb7/">Semburan Penghilang Hama</a></div>
+</div>
+
+<!-- Kesihatan -->
+<div class="category" onclick="toggleList('health')">
+<span class="category-icon">💖</span><strong>Kesihatan (Bayi, Kanak-kanak & Dewasa)</strong>
+</div>
+<div id="health" class="product-list">
+    <div class="product">👶 <a href="https://vt.tiktok.com/ZSHTshUe7Dxum-ZJmRl/">Mamz Oil Special Edition</a></div>
+    
+    
+</div>
+
+
+<!-- Kecantikan -->
+<div class="category" onclick="toggleList('beauty')">
+<span class="category-icon">💄</span><strong>Kecantikan (Skin Care, Perfume & Keperluan Lelaki/Wanita)</strong>
+</div>
+<div id="beauty" class="product-list">
+    <div class="product">🌸 <a href="https://vt.tiktok.com/ZSHTcxGyeNoxL-D3GR3/">PHENOM JOJO Edition Perfume</a></div>
+    <div class="product">✨ <a href="#">Contoh Produk Kecantikan (Tambah nanti)</a></div>
+</div>
+
+<div class="footer">
+💗 Terima kasih singgah! Semoga jumpa produk yang buat hidup anda lebih senang & happy! 🎀
+</div>
+
+</body>
+</html>
